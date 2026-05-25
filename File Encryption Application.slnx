@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Encrypted Vault Dashboard/Encrypted Vault Dashboard.vcxproj" Id="b21f631d-0594-4f82-ac5c-cea39711bdcb" />
+</Solution>
